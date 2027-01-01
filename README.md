@@ -1,5 +1,15 @@
 # Antigravity Native for BB
 
+> [!IMPORTANT]
+> **Deprecated.** BB now includes Antigravity in its built-in ACP provider.
+> Install Google's Antigravity CLI (`agy`) on the machine that runs your BB
+> threads, sign in with `agy acp --login`, and select **Antigravity**
+> (`acp-antigravity`) in BB. BB detects `agy` on the machine's PATH.
+> If you installed this standalone plugin, remove it with
+> `bb plugin remove antigravity-native`.
+
+The original plugin documentation follows for reference.
+
 Run [BB](https://getbb.app) threads through Google's native **`agy acp`**
 server. No third-party Antigravity adapter, standalone ACP server download,
 print-mode subprocess per turn, or conversation database polling.
